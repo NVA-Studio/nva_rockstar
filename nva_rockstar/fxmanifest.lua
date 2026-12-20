@@ -17,7 +17,3 @@ client_scripts {
     '@nva_lib/imports/menu.lua',
     'client/main.lua',
 }
-
-escrow_ignore {
-    'config.lua',
-}
